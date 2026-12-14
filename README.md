@@ -6,9 +6,9 @@
 ![releasedate](https://img.shields.io/badge/release%20date-October%2024-red)
 ![Opensource](https://img.shields.io/badge/OpenSource-Yes!-6f42c1)
 
-# Generalized Deep Learning-Based Segmentation with Multi-Algorithm Bidirectional Path Extension Tracking for Hybrid Machine Learning Prediction of iPS Progenitor Cell Dynamics #
+# iPSight: An Integrated AI Framework for iPS Progenitor Cell Segmentation, Tracking, and Dynamic Fate Prediction #
 
-The code in this repository is supplementary to our future publication **Generalized Deep Learning-Based Segmentation with Multi-Algorithm Bidirectional Path Extension Tracking for Hybrid Machine Learning Prediction of iPS Progenitor Cell Dynamics** 
+The code in this repository is supplementary to our future publication **iPSight: An Integrated AI Framework for iPS Progenitor Cell Segmentation, Tracking, and Dynamic Fate Prediction** 
 
   <div align="center">
     <img src="visualize.gif", width="600">
